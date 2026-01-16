@@ -38,11 +38,6 @@ async function fetchFXRates(
 
     const data = await response.json();
 
-    console.log(
-      "Fetched data from Frankfurter API:",
-      JSON.stringify(data, null, 2)
-    );
-
     // Transform the response to match our expected format
     const rates: FXRateData = {};
     if (data.rates) {
@@ -187,7 +182,7 @@ export async function loader({ request }: Route.LoaderArgs) {
 
   try {
     const fxData = await fetchFXRates(start, end);
-    const summary = processFXData(fxData, breakdown);
+    const summary = processFXData(fxData, breakdown, start, end);
 
     return Response.json(summary, {
       status: 200,

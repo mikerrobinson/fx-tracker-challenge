@@ -1,8 +1,8 @@
+andiron-cursor ✅
+
 # FX Rate Tracker - EUR to USD Exchange Rates 🍍
 
 A currency exchange rate tracker that fetches EUR to USD rates using the Frankfurter API and provides both API endpoints and a beautiful UI for visualizing exchange rate changes over time.
-
-**andiron-cursor ::white_check_mark::**
 
 ## Features
 
